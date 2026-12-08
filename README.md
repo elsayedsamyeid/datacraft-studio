@@ -11,9 +11,11 @@ in one fast, native Windows app. Your data never leaves your machine.
 
 <br>
 
-<a href="https://github.com/elsayedsamyeid/datacraft-studio/releases/latest/download/DataCraft-Studio-x64-setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="44"></a>
+<a href="https://apps.microsoft.com/detail/9P2M2SM4WMRQ"><img src="https://img.shields.io/badge/Get%20it%20from%20Microsoft%20Store-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Get it from Microsoft Store" height="44"></a>
 
-<sub>Windows 10 / 11 · 64-bit · Free forever · No account needed · <a href="https://github.com/elsayedsamyeid/datacraft-studio/releases/latest">Release notes</a></sub>
+<sub>No security prompt, and the Store keeps it up to date. No Store on your PC? <a href="https://github.com/elsayedsamyeid/datacraft-studio/releases/latest/download/DataCraft-Studio-x64-setup.exe">Download the installer</a>.</sub>
+
+<sub>Windows 10 / 11 · 64-bit · Free forever · Free account · <a href="https://github.com/elsayedsamyeid/datacraft-studio/releases/latest">Release notes</a></sub>
 
 <br><br>
 
@@ -65,7 +67,7 @@ A Rust core in a native window. It starts in a moment and needs no Java runtime.
 <td valign="top">
 
 ### 🔒 Private by design
-No telemetry and no account for Free. Database passwords stay in Windows Credential Manager.
+No telemetry. Database passwords stay in Windows Credential Manager.
 
 </td>
 <td valign="top">
@@ -138,18 +140,21 @@ CSV and Excel, copy as CSV, TSV, JSON or Markdown, and stream very large results
 
 ## 💎 Free and Pro
 
-One app for everyone. Free has no time limit and needs no account. Sign in with a Pro account and Pro unlocks in the same app, with no reinstall.
+One app for everyone. Free has no time limit and needs a free account. When that account has Pro, Pro unlocks in the same app, with no reinstall.
 
 | | Free | Pro |
 | --- | :---: | :---: |
-| All twelve data sources, unlimited connections | ✅ | ✅ |
+| All data sources except Oracle, unlimited connections | ✅ | ✅ |
 | Metadata explorer and database search | ✅ | ✅ |
 | Query editor with engine-aware autocomplete | ✅ | ✅ |
 | Result grid, JSON viewer, aggregates, export | ✅ | ✅ |
+| Query history | Last 7 days, one connection at a time | Full history, search everywhere, compare and restore |
+| Saved workspace | 25 saved items | Unlimited, with folders, versions and tags |
+| Data import from a file | Create or append | Also upsert, replace, pause and resume, recovery, rejected-row report |
+| Complete-source export | One at a time, uncompressed | Queue, pause and resume, compression |
+| Oracle Database | | ✅ |
 | Command palette, light and dark themes | ✅ | ✅ |
 | Visual query builders for SQL, MongoDB and Elasticsearch | | ✅ |
-| Query history and saved workspace | | ✅ |
-| Guided data import wizard | | ✅ |
 | Data migration between engines | | ✅ |
 | Provider health checks | | ✅ |
 | AI assistant with your choice of model provider | | ✅ |
@@ -163,19 +168,19 @@ One app for everyone. Free has no time limit and needs no account. Sign in with 
 <details>
 <summary><b>Windows says it protected my PC. Is DataCraft safe?</b></summary>
 <br>
-DataCraft isn't code signed yet, so Windows SmartScreen doesn't recognise the publisher. Choose <b>More info → Run anyway</b>. To check the download first, compare <code>Get-FileHash .\DataCraft-Studio-x64-setup.exe</code> with the SHA-256 in the <a href="https://github.com/elsayedsamyeid/datacraft-studio/releases/latest">release notes</a>.
+Install from the <a href="https://apps.microsoft.com/detail/9P2M2SM4WMRQ">Microsoft Store</a> to avoid this prompt. The direct installer isn't code signed yet, so Windows SmartScreen doesn't recognise the publisher: choose <b>More info → Run anyway</b>. To check the download first, compare <code>Get-FileHash .\DataCraft-Studio-x64-setup.exe</code> with the SHA-256 in the <a href="https://github.com/elsayedsamyeid/datacraft-studio/releases/latest">release notes</a>.
 </details>
 
 <details>
 <summary><b>How do I update?</b></summary>
 <br>
-Pro updates itself: when a new version is ready, click <b>Install and restart</b>. On Free, download and run the new installer over the one you have. You never need to uninstall first, and your connections and settings are kept.
+Pro updates itself: when a new version is ready, click <b>Install and restart</b>. On Free, download and run the new installer over the one you have. You never need to uninstall first, and your connections and settings are kept. If you installed from the Microsoft Store, updates come through the Store.
 </details>
 
 <details>
 <summary><b>Is Free really free?</b></summary>
 <br>
-Yes. No time limit, no connection limit and no account. All twelve data sources are included.
+Yes. No time limit and no connection limit. It needs a free account. Every data source except Oracle is included.
 </details>
 
 <details>
